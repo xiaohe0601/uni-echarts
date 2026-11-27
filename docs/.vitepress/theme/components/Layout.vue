@@ -21,7 +21,7 @@
     </template>
 
     <template #aside-outline-after>
-      <SpecialSponsors tier="platinum"></SpecialSponsors>
+      <SpecialSponsors v-if="!iframeVisible" tier="platinum"></SpecialSponsors>
     </template>
 
     <template #layout-bottom>
